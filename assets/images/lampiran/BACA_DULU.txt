@@ -1,0 +1,20 @@
+FOLDER LAMPIRAN
+====================================
+Taruh gambar-gambar lampiran (dokumentasi tambahan, data mentah, surat,
+foto alat, dsb.) di folder ini: assets/images/lampiran/
+
+Setiap file gambar yang kamu taruh di sini (format .png/.jpg/.jpeg) akan
+OTOMATIS dibuatkan satu slide tersendiri di bagian "Lampiran" — tepat
+sebelum slide "Terima Kasih" — saat build_pptx.py dijalankan ulang.
+
+Urutan slide lampiran mengikuti urutan nama file (urut abjad), jadi beri
+nama berurutan, contoh:
+  lampiran-01-surat-izin.png
+  lampiran-02-data-mentah.png
+  lampiran-03-dokumentasi-alat.png
+
+Judul slide otomatis diambil dari nama file (tanda - dan _ diganti spasi),
+jadi beri nama file yang deskriptif.
+
+Tidak perlu mengedit script — cukup taruh file gambar di sini, lalu jalankan:
+  python PPT_Sidang_Lengkap/build_pptx.py
